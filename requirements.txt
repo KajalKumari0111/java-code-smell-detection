@@ -1,7 +1,8 @@
 requests
 python-dotenv
 pandas
-openpyxlscikit-learn
+openpyxl
+scikit-learn
 matplotlib
 fastapi
 uvicorn
